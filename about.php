@@ -18,7 +18,7 @@ ob_start();
       and insights in tech.
       Our goal is to inspire and help others in their learning paths, just as we continue to grow every day.
     </p>
-    <div class="grid sm:grid-cols-3 gap-6 max-w-6xl mx-auto">
+    <div class="grid sm:grid-cols-2 gap-6 max-w-6xl mx-auto">
       <!-- Author 1 -->
       <div class="bg-gray-50 dark:bg-gray-800 rounded-lg p-6 shadow hover:shadow-lg transition">
         <!-- <img
@@ -48,12 +48,12 @@ ob_start();
         </p>
       </div>
       <!-- Author 3 -->
-      <div class="bg-gray-50 dark:bg-gray-800 rounded-lg p-6 shadow hover:shadow-lg transition">
-        <!-- <img
+      <!-- <div class="bg-gray-50 dark:bg-gray-800 rounded-lg p-6 shadow hover:shadow-lg transition">
+        <img
           src="https://via.placeholder.com/120"
           alt="Author 3"
           class="w-24 h-24 mx-auto rounded-full mb-4"
-        />  -->
+        /> 
         <h3 class="text-xl font-semibold text-gray-800 dark:text-gray-100">
           Vanshika Tyagi
         </h3>
@@ -61,7 +61,7 @@ ob_start();
           I am Vanshika, a B.Tech Computer Science student with a specialization in Artificial Intelligence. I am
           passionate about technology, content creation, and building innovative projects that create impact.
         </p>
-      </div>
+      </div> -->
     </div>
   </div>
 </section>

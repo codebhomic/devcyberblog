@@ -39,7 +39,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             if ($user['user_type'] == 'admin') {
                 if(!isset($_GET['next'])){
-                    header('location: admin/dashboard.php');
+                    // print_rdie(SITE_URL.'admin/dashboard.php');
+                    ?>
+                <script>
+                    window.location.href = "<?= SITE_URL.'admin/dashboard.php'; ?>"
+                </script>
+                <?php
+                    header('location: ');
                 }else{
                     $next = trim(htmlspecialchars($_GET['next']));
                 }
